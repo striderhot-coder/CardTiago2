@@ -22,7 +22,7 @@ export const newWorkData = [
   { id: 'nw-12', src: 'img2/Update/phototune.ai_1796151222.png', title: 'Phototune Study 3', category: 'Photo Art', description: 'A photo-based artwork refined with color tuning to emphasize depth and atmosphere.' },
   { id: 'nw-13', src: 'img2/Update/puppyfight-01-01.png', title: 'Puppy Fight 01', category: 'Illustration', description: 'A playful illustration of two puppies mid-action, full of energy, motion and expressive character.' },
   { id: 'nw-14', src: 'img2/Update/rrr1-01.png', title: 'RRR 01', category: 'Concept Art', description: 'A concept sketch exploring form, composition and a striking visual idea in a raw, energetic style.' },
-  { id: 'nw-15', src: 'img2/Update/ellaglasses-01.png', title: 'Ella Glasses 01', category: 'Concept Art', description: 'A concept sketch exploring form, composition and a striking visual idea in a raw, energetic style.' },
+  { id: 'nw-15', src: 'img2/Update/ellaglasses.png', title: 'Ella Glasses', category: 'Concept Art', description: 'A concept sketch exploring form, composition and a striking visual idea in a raw, energetic style.' },
 ]
 
 
