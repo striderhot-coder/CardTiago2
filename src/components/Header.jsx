@@ -68,6 +68,11 @@ const Header = () => {
           </NavLink>
         </li>
         <li>
+          <NavLink to="/new-work" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+            New Work
+          </NavLink>
+        </li>
+        <li>
           <NavLink to="/cosmic-invoice" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
             Cosmic Invoice
           </NavLink>

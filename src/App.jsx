@@ -11,6 +11,7 @@ import Contact from './pages/Contact'
 import ConvergeReality from './pages/ConvergeReality'
 import Videos from './pages/Videos'
 import Universe from './pages/Universe'
+import NewWork from './pages/NewWork'
 import CardGame from './pages/CardGame'
 import AirHockey from './pages/AirHockey'
 import CosmicInvoice from './pages/CosmicInvoice'
@@ -37,6 +38,7 @@ function App() {
             <Route path="/book" element={<ConvergeReality />} />
             <Route path="/videos" element={<Videos />} />
             <Route path="/cosmic-invoice" element={<CosmicInvoice />} />
+            <Route path="/new-work" element={<NewWork />} />
           </Routes>
         </main>
         <Footer />
